@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .container div {
+            float: left;
+            width: 25%;
+            height: 100%;
+            /* border: 2px solid pink; */
+            padding: 12px;
+        }
+
+        .container div img {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .container::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Images</h1>
+    <div class="container">
+        <div>
+            <img src="gallery-images/falls2.jpg">
+            <img src="gallery-images/nature.jpg">
+            <img src="gallery-images/paris.jpg">
+        </div>
+        <div> <img src="gallery-images/paris.jpg">
+            <img src="gallery-images/falls2.jpg">
+            <img src="gallery-images/underwater.jpg">
+        </div>
+        <div> <img src="gallery-images/falls2.jpg">
+            <img src="gallery-images/nature.jpg">
+            <img src="gallery-images/paris.jpg">
+        </div>
+        <div> <img src="gallery-images/paris.jpg">
+            <img src="gallery-images/falls2.jpg">
+            <img src="gallery-images/underwater.jpg">
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        .container{
+            width: 500px;
+            height: 400px;
+            color: rgb(105, 105, 26);
+            border: 2px solid blue;
+            position: relative;
+            left: 20px;
+            top: 50px;
+        }
+        .container div:nth-child(3){
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            color: rgb(105, 105, 26);
+            border: 2px solid rgb(23, 23, 33);
+            left: 40px;
+            top: 80px;
+            background-color: brown;
+        }
+        .container div:nth-child(2){
+            width: 150px;
+            height: 150px;
+            color: rgb(105, 105, 26);
+            border: 2px solid rgb(176, 47, 107);
+            position: absolute;
+            left: 50px;
+            top: 10px;
+            background-color: black;
+        }
+        .container div:nth-child(1){
+            width: 100%;
+            height: 100px;
+            color: rgb(48, 236, 89);
+            border: 2px solid rgb(41, 250, 66);
+            position: absolute;
+            /* left: 0px; */
+            top: 180px;
+            right: 0px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+</body>
+</html>

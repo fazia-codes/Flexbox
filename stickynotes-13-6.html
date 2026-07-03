@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+        }
+
+        /* .box{
+    border: 2px solid blue;
+    width: 10%;
+} */
+
+        /* .g{
+    background-color: rgb(93, 153, 93);
+    border: 5px solid yellowgreen; 
+} */
+
+        /* .b{
+    background-color:rgb(89, 89, 189);
+    border: 8px solid purple;
+} */
+
+        .tags {
+            display: flex;
+            flex-direction: row;
+            gap: 05px;
+            padding: 3px;
+            background-color:lightgoldenrodyellow;
+            border: 5px solid rgb(104, 34, 97);
+            height: auto;
+            flex: 1;
+            flex-wrap: wrap;
+            justify-content:space-between;
+        }
+
+        .tags div {
+            width: 32.5%;
+            border: 3px solid rgb(93, 84, 44);
+            border-radius: 2%;
+        }
+
+        .col-1 {background-color: rgb(143, 143, 232);
+        color:rgb(252, 252, 252)}
+        .col-2 {background-color: rgb(143, 232, 180);
+        color:rgb(108, 47, 7)}
+        .col-3 {background-color: rgb(232, 143, 225);
+        color:rgb(34, 34, 130)}
+        .col-4 {background-color: rgb(226, 232, 143);
+        color:rgb(38, 84, 55)}
+        .col-5 {background-color: rgb(232, 143, 156);
+        color:rgb(133, 38, 68)}
+        .col-6 {background-color: rgb(143, 211, 232);
+        color:rgb(1, 1, 1)}
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <div class="box">
+            a
+            <div class="g">Green</div>
+            <div class="b">Blue</div>
+        </div>
+        <div class="box">b
+            <div class="g">Green</div>
+            <div class="b">Blue</div>
+        </div>
+        <div class="box">c
+            <div class="g">Green</div>
+            <div class="b">Blue</div>
+        </div>
+        <div class="box">d
+            <div class="g">Green</div>
+            <div class="b">Blue</div>
+        </div>
+        <div class="box">e
+            <div class="g">Green</div>
+            <div class="b">Blue</div>
+        </div>
+    </div>  -->
+        <div class="tags">
+            <div class="col-1">
+                <h1>🏢 Document Structure Tags</h1>
+                <p>These tags form the mandatory foundation of every HTML web document</p>
+                <ul>
+                    <li>&lt;!DOCTYPE html&gt;: Declares the document type as HTML5 to the browser.</li>
+                    <li>&lt;html&gt;: Acts as the root container for the entire webpage code.</li>
+                    <li>&lt;head&gt;: Stores invisible page metadata, character sets, titles, and linked stylesheets.</li>
+                    <li>&lt;title&gt;: Establishes the webpage title displayed on the browser tab.</li>
+                    <li>&lt;body&gt;: Encloses all the visible contents like text, graphics, and links.</li>
+                </ul>
+            </div>
+            <div class="col-2">
+                <h1>📝 Text Formatting & Layout Tags</h1>
+                <p>Use these tags to control text alignment, typography, and structural breaks.</p>
+                <ul>
+                    <li>&lt;h1&gt; to &lt;h6&gt;: Defines heading levels, with &lt;h1&gt; being the largest and
+                        &lt;;h6&gt; the smallest.</li>
+                    <li>&lt;tp&gt;: Groups text together into a standard paragraph.</li>
+                    <li>&lt;br&gt;: Triggers a single line break without starting a new paragraph.</li>
+                    <li>&lt;hr&gt;: Inserts a thematic horizontal rule or line break across the page.</li>
+                    <li>&lt;strong&gt; / &lt;b&gt;: Makes text bold to emphasize importance.</li>
+                    <li>&lt;em&gt; / &lt;i&gt;: Applies italics to emphasize or style specific words.</li>
+                </ul>
+            </div>
+            <div class="col-3">
+                <h1>🔗 Media & Hyperlink Tags</h1>
+                <p>These tags integrate media assets and connect different locations together</p>
+                <ul>
+                    <li>&lt;a&gt;: Uses an href attribute to link your webpage to another web target.</li>
+                    <li>&lt;img&gt;: Displays an image via a source path (src), and requires no closing tag.</li>
+                </ul>
+            </div>
+            <div class="col-4">
+                <h1>📋 List & Table Tags</h1>
+                <p>Organize your complex data structures using ordered arrays or structured matrices.</p>
+                <ul>
+                    <li>&lt;ul&gt;: Creates an unordered, bulleted collection of items.</li>
+                    <li>&lt;ol&gt;: Generates an ordered, sequentially numbered list of items.</li>
+                    <li>&lt;li&gt;: Identifies a specific individual list entry inside lists.</li>
+                    <li>&lt;table&gt;: Initializes a grid system to present structural data charts.</li>
+                    <li>&lt;tr&gt;: Defines a horizontal data row within a table layout.</li>
+                    <li>&lt;td&gt;: Declares an individual standard data cell inside a table row.</li>
+                </ul>
+            </div>
+            <div class="col-5">
+                <h1>📂 Semantic & Layout Container Tags</h1>
+                <p>Modern structural frameworks use semantic elements to explicitly describe page sections to search engines and tools.</p>
+                <ul>
+                    <li>&lt;header&gt;: Encloses top-level navigation, titles, or branding elements.</li>
+                    <li>&lt;nav&gt;: Dedicated strictly to wrapping the primary website navigation links.</li>
+                    <li>&lt;main&gt;: Wraps the singular, primary central text or purpose block of your page.</li>
+                    <li>&lt;section&gt;: Identifies isolated thematic chapters or regions inside a document.</li>
+                    <li>&lt;footer&gt;: Packages bottom-of-page details like copyright notices and site maps.</li>
+                    <li>&lt;div&gt;: Acts as a generic block-level style container when no specific meaning applies.</li>
+                </ul>
+            </div>
+            <div class="col-6">
+                <h1>📥 Form & Interactive Tags</h1>
+                <p>These elements let you accept inputs and capture specific data choices from visitors.</p>
+                <ul>
+                    <li>&lt;form&gt;: Configures an interactive portal area to process visitor entries.</li>
+                    <li>&lt;input&gt;: Renders field entries such as text fields, checkboxes, or dates.</li>
+                    <li>&lt;button&gt;: Generates a clickable layout feature to submit data forms.</li>
+                </ul>
+            </div>
+        </div>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .color {
+            background-color: rgb(127, 206, 255);
+            border: 5px solid rgb(112, 128, 61);
+            display: flex;
+            padding: 10px;
+            height: 300px;
+            text-align: center;
+            align-items: center;
+        }
+
+        .color-b {
+            background-color: rgb(115, 115, 205);
+            width: 150px;
+            flex: none;
+            height: 200px;
+            align-items: center;
+            padding-inline: auto;
+            margin-block: auto;
+        }
+
+        .color-g {
+            background-color: rgb(141, 138, 93);
+            width: 300px;
+            flex: 1;
+        }
+
+        .color-p {
+            background-color: rgb(171, 104, 104);
+            width: 200px;
+            flex: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="color">
+        <div class="color-b">Blue</div>
+        <div class="color-g">Green</div>
+        <div class="color-p">Pink</div>
+    </div>
+</body>
+
+</html>
